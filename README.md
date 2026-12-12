@@ -1,5 +1,6 @@
-# Contains Studio AI Agents
-# Contains Studio AI Agents 專業工作室
+# Contains Studio AI Agents | 工作室角色指南
+
+> **繁中導覽**　這個分支為 [Contains Studio 的 agents](https://github.com/contains-studio/agents) 加入 37 份角色文件的繁中內容與 Mermaid 圖解。可從 [UI 設計師](design/ui-designer.md)、[前端開發者](engineering/frontend-developer.md)與[後端架構師](engineering/backend-architect.md)比較同一項功能在不同角色下的工作重點。
 
 A comprehensive collection of specialized AI agents designed to accelerate and enhance every aspect of rapid development. Each agent is an expert in their domain, ready to be invoked when their expertise is needed.
 
@@ -32,7 +33,7 @@ flowchart TD
 
 1. **Download this repository | 下載此儲存庫:**
    ```bash
-   git clone https://github.com/contains-studio/agents.git
+   git clone https://github.com/tboydar/Contains-studio-agents.git agents
    ```
 
 2. **Copy to your Claude Code agents directory | 複製到您的 Claude Code agents 目錄:**
