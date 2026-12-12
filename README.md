@@ -227,6 +227,18 @@ Some agents trigger automatically in specific contexts:
 - **experiment-tracker** - When feature flags are added  
   **實驗追蹤器** - 當添加功能標誌時
 
+## Fork exercise · Keyboard handoff | 本分支練習 · 鍵盤操作交接
+
+Use the same editable city field for all three roles. The user types `台`, opens the list and moves to `台中`. This example keeps the typed text on cancel.
+
+| Role / 角色 | Handoff / 交付內容 |
+| --- | --- |
+| [UI designer](design/ui-designer.md) | Draw the open list and both outcomes. 畫出展開、取消和選定三種狀態，標明目前游標所在的選項。 |
+| [Frontend developer](engineering/frontend-developer.md) | Track typed text separately from the active option. 將輸入的「台」與清單反白的「台中」分開記錄。 |
+| [Test writer](engineering/test-writer-fixer.md) | Reset the field before each check. 從相同的展開狀態各測一次，按 `Escape` 應收起清單並保留「台」，按 `Enter` 則收起清單並填入「台中」。 |
+
+The [W3C combobox pattern](https://www.w3.org/WAI/ARIA/apg/patterns/combobox/) describes both keys and optional clearing behavior. 本例選擇取消時保留文字，交接時請把這項設計決定寫進驗收條件。
+
 ## 💡 Best Practices | 最佳實務
 
 1. **Let agents work together** - Many tasks benefit from multiple agents  
